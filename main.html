@@ -8,6 +8,66 @@
     <title>Document</title>
 </head>
 <body>
+    <div class="container">
+        <div class="image-container">
+            <div class="transparent-black-background"></div>
+            <figure class="image-odin">
+                <img id="image-odin" src="/images/sign-up-form.png" alt="odin logo" width="140px" height="180px">
+                <figcaption id="image-odin-caption">ODIN</figcaption>
+            </figure>
+            <figure class="image">
+                <img id="image-leaves" src="/images/halie-west-25xggax4bSA-unsplash.jpg" alt="close up shot of leaves">
+                <figcaption id="image-leaves-caption">Photo by <a href="https://unsplash.com/@haliewestphoto?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Halie West</a> on <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a></figcaption>
+            </figure>
+            
+        </div>
+        <div class="subscribe-page">
+            <div class="text">
+                <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up now to get started.</p>
+                <p>You know you want to.</p>
+            </div>
+            <div class="form">
+            <form id="myform" action="">
+                <fieldset>
+                <legend>Contact Information</legend>
+                <p style="font-size: 2rem; font-weight: bold;">Let's do this!</p>
+                <div class="form-grid">
+                    <div class="form-item">
+                    <label for="first-name">FIRST NAME</label>
+                    <input type="text" id="first-name" name="first-name" required>
+                    </div>
+                    <div class="form-item">
+                    <label for="second-name">SURNAME</label>
+                    <input type="text" id="second-name" name="second-name" required>
+                    </div>
+                    <div class="form-item">
+                    <label for="email">EMAIL</label>
+                    <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-item">
+                    <label for="phone-number">PHONE NUMBER</label>
+                    <input type="tel" id="phone-number" name="phone-number">
+                    </div>
+                    <div class="form-item">
+                    <label for="password">PASSWORD</label>
+                    <input type="password" name="password" id="password" required>
+                    </div>
+                    <div class="form-item">
+                    <label for="confirm-password">CONFIRM PASSWORD</label>
+                    <input type="password" id="confirm-password" name="confirm-password" required>
+                    </div>
+                </div>
+                </fieldset>
+            </form>
+            </div>
+            <div class="button-container">
+                <button id="submit-button" type="submit" form="myform">Create Account</button>
+                <p id="button-p">Already have an account? <span style="color: #596D48; font-weight: bold;"> Log in </span> </p>
+            </div>
+        </div>
+    </div>
+
+
     
 </body>
 </html>

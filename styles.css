@@ -1,0 +1,169 @@
+/* RULES */
+figure, body{
+  margin: 0;
+  padding: 0;
+}
+fieldset{
+  border: 0;
+}
+
+legend { display: none; }
+
+a:visited, a, a:hover, a:focus{
+  color: white;
+}
+/* *********************************** */
+.container {
+    display: flex;
+    background-color: #eeeeee;
+    height: 100vh;
+}
+
+.image-container {
+  position: relative;
+}
+
+.transparent-black-background{
+  position: absolute;
+  top: 15rem;
+  width: 700px;
+  height: 300px;
+  background-color: black;
+  opacity: 0.5;
+  z-index: 1;
+}
+.image{
+  width: 700px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+#image-leaves{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+#image-leaves-caption{
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  translate: -50%;
+  color: white;
+}
+
+#image-odin{
+  position: absolute;
+  top: 18.5rem;
+  left: 160px;
+  z-index: 2;
+}
+
+#image-odin-caption{
+  position: absolute;
+  font-size: 8rem;
+  font-family: Odin;
+  top: 20rem;
+  left: 300px;
+  color: white;
+  z-index: 2;
+}
+
+.subscribe-page {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.text{
+  padding: 4rem;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+p{
+  max-width: 50ch;
+  text-overflow: ellipsis;
+  margin: 1.5rem auto;
+}
+
+.form{
+  display: flex;
+  background-color: whitesmoke;
+  justify-content: center;
+  padding-left: 1vw;
+  padding-top: 2vw;
+  padding-bottom: 2vw;
+  box-shadow: 0px 5px 6px -6px black;
+  
+}
+
+.form-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  max-width: 800px;
+}
+
+.form-item {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 calc(50% - 1.5rem);
+  min-width: 40ch;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #363535;
+  letter-spacing: 0.1rem;
+  
+}
+
+input {
+  padding: 0.5rem;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  width: 40ch;
+}
+
+input[type="password"]:invalid{
+  border: 2px solid red;
+}
+
+input:focus{
+  border: 2px solid blue;
+}
+
+#submit-button{
+  padding: 0;
+  font-size: x-large;
+  font-weight: 700;
+  color: white;
+  background-color: #596D48;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  margin-top: 3rem;
+  margin-left: 8rem;
+  width: 360px;
+  height: 60px;
+}
+.button-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+#button-p{
+  margin: 0;
+  margin-left: 8rem;
+  margin-top: 1rem;
+}
+@font-face{
+  font-family: Odin;
+  src: url('./fonts/Norse-Bold.otf');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
